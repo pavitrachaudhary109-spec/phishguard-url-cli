@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phishguard-url-cli"
+version = "1.0.0"
+description = "Offline heuristic phishing URL risk analyzer CLI built with the Python standard library."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Pavitra Chaudhary" }]
+keywords = ["cybersecurity", "phishing", "url-analyzer", "cli", "security"]
+
+[project.scripts]
+phishguard = "phishguard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["phishguard*"]
